@@ -1,0 +1,19 @@
+# Go 编译产物
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+vendor/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 系统、临时文件
+.DS_Store
+Thumbs.db
+*.log
+.env
