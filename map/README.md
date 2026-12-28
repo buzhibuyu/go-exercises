@@ -21,3 +21,21 @@
 6. 使用 defer 释放锁和通知任务完成。
 7. 等待所有 Goroutine 完成。
 8. 打印 Map 长度，以及 m[5]、m[10]。
+
+现在请你独立写一个完整程序：
+- 创建 map[int]int。
+- 使用 sync.RWMutex。
+- 启动20个 Goroutine 写入数据。
+- 等待所有写入完成。
+- 再启动20个 Goroutine 并发读取数据。
+- 读取时使用 RLock()。
+- 写入时使用 Lock()。
+- 最后打印 Map 长度。
+
+要求：
+1. 创建一个 map[string]int。
+2. 启动10个 Goroutine。
+3. 每个 Goroutine 写入一个数据，Key 为自己的编号（例如 "user1"），Value 为编号的平方。
+4. 使用 sync.WaitGroup 等待所有 Goroutine。
+5. 使用 sync.Mutex 保护 Map 写入。
+6. 最后打印 Map 长度。
