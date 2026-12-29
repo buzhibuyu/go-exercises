@@ -26,3 +26,35 @@
    - 必须使用 append(nums[:1], nums[2:]...)。
 7. 使用 range 遍历切片。
 8. 打印最终切片、len 和 cap。
+
+任务：学生成绩管理程序
+你需要独立实现：
+func addScore(scores []int, score int) []int
+
+func deleteScore(scores []int, index int) ([]int, error)
+
+func updateScore(scores []int, index int, score int) error
+
+func printScores(scores []int)
+
+
+验收要求：
+- 新增成绩，支持追加多个成绩。
+- 删除指定下标。
+- 修改指定下标。
+- 打印全部成绩。
+- 负数下标、越界下标要正确处理。
+- 删除最后一个元素也要正确处理。
+建议测试：
+scores := []int{80, 90, 75}
+
+scores = addScore(scores, 100)
+fmt.Println(scores)
+
+err := deleteScore(scores, 1)
+fmt.Println(err, scores)
+
+err = updateScore(scores, 0, 95)
+fmt.Println(err, scores)
+
+printScores(scores)
