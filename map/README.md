@@ -39,3 +39,17 @@
 4. 使用 sync.WaitGroup 等待所有 Goroutine。
 5. 使用 sync.Mutex 保护 Map 写入。
 6. 最后打印 Map 长度。
+
+任务：实现一个安全的用户信息管理器。
+
+要求：
+1. 创建 map[int]string。
+2. 使用 sync.RWMutex。
+3. 实现三个函数：
+   - Set(id int, name string)：添加或修改用户。
+   - Get(id int) (string, bool)：查询用户。
+   - Delete(id int)：删除用户。
+4. 使用 10 个 Goroutine 并发写入用户。
+5. 使用 10 个 Goroutine 并发读取用户。
+6. 使用 sync.WaitGroup 等待所有 Goroutine 完成。
+7. 最后打印 Map 中的用户数量。
