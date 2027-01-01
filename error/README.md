@@ -55,3 +55,18 @@ main 中需要完成：
 4. 用 %w 包装其中一个错误。
 5. 使用 errors.Is() 判断是否为用户不存在。
 6. 使用 errors.As() 提取 AppError，打印错误码。
+
+练习一：独立编写
+请你自己编写一个完整的 Go 程序，满足以下要求：
+1. 定义一个 AppError 结构体，包含：
+   - Code int
+   - Message string
+2. 实现 Error() 方法。
+3. 定义一个错误变量 ErrUserNotFound。
+4. 编写 getUser(id int) error 函数：
+   - id == 0，返回包装后的 ErrUserNotFound。
+   - id == 1，返回包装后的 AppError，Code 为 5001，Message 为 "database error"。
+   - 其他情况返回 nil。
+5. 在 main 中分别测试 id == 0 和 id == 1：
+   - 使用 errors.Is 判断是否为 ErrUserNotFound。
+   - 使用 errors.As 提取 AppError 并打印 Code、Message。
