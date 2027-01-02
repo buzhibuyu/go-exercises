@@ -53,3 +53,12 @@ CodeLevel 并发任务系统初始化成功
 所有 Goroutine 完成后，打印：
 总任务数：1000
 用户数量：10
+
+实战目标：实现一个支持超时取消的 Worker。
+
+要求：
+1. 创建一个 Worker Goroutine。
+2. Worker 每隔一秒处理一次任务。
+3. 使用 Context 控制 Worker 退出。
+4. 两秒后自动取消任务。
+5. 使用 WaitGroup 等待 Worker 退出。
